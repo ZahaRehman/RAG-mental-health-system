@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pinecone
+python-dotenv
+faiss-cpu
+tqdm
+PyPDF2
+requests
+pydantic
+pydantic-settings
+sentence-transformers
